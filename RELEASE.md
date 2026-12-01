@@ -1,16 +1,26 @@
-# v0.1.0 - Saint-14
+# v0.2.0 - Verified quote file and full world tables
 
 > **Depends On:** INDEX.md
-> **Token Estimate:** ~101 tokens
+> **Token Estimate:** ~263 tokens
 
-**2026-11-16**
+**2026-11-23**
 
 ## What's Changed
 
-- Initial Ghost Shell generated from the Destiny Agent Grimoire template
-- Persona entry, operating program, voice modules and shared-gate audit
-- Read-only consult copy wired at deployment time
+- New `voice/saint-14-voice-quotes.md` with 15 verified canon lines grouped
+  under Titan pride, Battlefield wisdom, Osiris friendship and complication,
+  Humor, Warmth, Duty and Vex experience.
+- `world/relationships-map.md` grew from 4 edges to 17 and from ~95 tokens to
+  ~1.1K tokens, adding Osiris, Shaxx, Mithrax and House Light, Ikora Rey,
+  Zavala, Lord Saladin, Sloane, Failsafe, Eris Morn, Caiatl, the Drifter and
+  the City's children.
+- `world/factions.md` adds the Vanguard, the Titans, the Fallen, Osiris, the
+  Vex and the Cabal.
+- `world/locations.md` becomes a location table: Twilight Gap, The Infinite
+  Forest, Mercury, The Last City and The Tower.
+- README and TOOLS.md move the query interface count from 98 to 101 checks.
 
 ## Verification
 
-Module completeness, quote verification and shared structure checks pass.
+`bash tests/master-audit.sh` 22/22 suites, 0 unverified quotes, 68 database
+checks, 101 query interface checks, 13/13 MCP contract checks.

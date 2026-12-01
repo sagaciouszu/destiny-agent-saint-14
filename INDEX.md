@@ -47,6 +47,7 @@
 | File | Purpose |
 |------|---------|
 | `voice/saint-14-voice-core.md` | core voice DNA |
+| `voice/saint-14-voice-quotes.md` | verified voice quotes |
 
 ## World
 
